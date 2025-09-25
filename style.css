@@ -1,0 +1,112 @@
+.top{
+    border: 1px solid black;
+    background: linear-gradient(90deg,rgb(36, 36, 242),rgb(9, 0, 0));
+     height: 110px;  
+     position: sticky;
+     top: 0px;
+}
+.sign{
+    margin-top: 25px;
+    float: right;
+    margin-right: 5px;
+    
+    color: black;
+}
+.logo{
+    background-image: url(https://media.licdn.com/dms/image/v2/D4D0BAQESji6QYn0B1Q/company-logo_200_200/B4DZawDt6bHAAM-/0/1746710488373/mirai_school_of_technology_logo?e=2147483647&v=beta&t=ffQsWJ1xdSwCqKPKbDTLnoQscngGhXTd4XeEhFSNOGY);
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: aliceblue;
+   margin-top: 25px;
+    margin-left: 5px; 
+    float: left;
+   }
+   .bod{
+    border: 1px solid black;
+    height: 750px;
+    background-image: url(https://i.pinimg.com/1200x/5f/48/5e/5f485e47b9d58b2539351dc15ddd82ea.jpg) ;
+    background-repeat: no-repeat;
+    background-size: 100%
+   }
+   .text{
+    color: aliceblue;
+    font-size: 20px;
+   }
+   .places{
+    background: linear-gradient(75deg,yellow , green );
+    height: 50px;
+    text-align: center;
+    margin-top: -20px;
+    padding: 2%;
+   }
+   .mir{
+    margin-left: 72px;
+   }
+   a{
+    text-decoration: none;
+    color: aliceblue;
+   }
+   .india{
+    background-image: url(https://i.pinimg.com/1200x/e9/1a/b6/e91ab6d60ffd80c74e6364c96f293a84.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    border: 1px solid black;
+    font-family: cursive;
+   }
+   .brazil{
+     background-image: url(https://i.pinimg.com/736x/d1/a2/20/d1a220868d8adadb847eeab31925f199.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    border: 1px solid black;
+    font-family: cursive;
+   }
+   .japan{
+    background-image: url(https://i.pinimg.com/736x/91/7a/61/917a61e785b798504e9512188ebe2cb1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    border: 1px solid black;
+    font-family: cursive;
+   }
+   .argentina{
+    background-image: url(https://i.pinimg.com/1200x/0e/36/c0/0e36c0dcde1859192c37555a6ebc562f.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    border: 1px solid black;
+    font-family: cursive;
+   }
+  .contactus{
+    border: 1px solid black;
+    font-size: 30px;
+    border-radius: 5px;
+    padding: 2%;
+    background: linear-gradient(45deg,pink,white);
+    display: grid;
+    height: 500px;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap: 2%;
+  }
+  .mob{
+    border: 1px solid black;
+    width: 400px;
+    border-radius: 5px;
+   grid-column: 2/3;
+   grid-row: 3/4;
+  }
+  .email{
+    border: 1px solid black;
+    width: 400px;
+    border-radius: 5px;
+   grid-column: 3/4;
+   grid-row: 3/4;
+  }
+  .text3{
+    grid-column: 1/5;
+  }
+  body{
+    background-image: url(https://i.pinimg.com/1200x/e6/ef/24/e6ef243ddd2791060c5defb56bacf341.jpg);
+  }
